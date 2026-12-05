@@ -197,7 +197,7 @@ function App() {
             backgroundImage="/wedding_gif.gif"
             backgroundPosition="center center"
             eventTheme="Morpankhi Vaibhav Hues"
-            eventThemeColors="Teal, Emerald, Peacock_Blue, Antique_Gold"
+            eventThemeColors="Teal, Peacock_Blue, Antique_Gold"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
@@ -213,7 +213,7 @@ function App() {
             backgroundImage="/reception_gif.gif"
             backgroundPosition="center center"
             eventTheme="Soft Regal Hues"
-            eventThemeColors="Ivory, Champagne, Beige, Rose"
+            eventThemeColors=" Champagne, Beige, Rose"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
