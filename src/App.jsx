@@ -196,20 +196,24 @@ function App() {
             venue="The Sea Coast Farm & Cafe, Virar (W)"
             backgroundImage="/wedding_gif.gif"
             backgroundPosition="center center"
+            eventTheme="Morpankhi Vaibhav Hues"
+            eventThemeColors="Teal, Emerald, Peacock_Blue, Antique_Gold"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
 
           <EventSlide
-            label="CELEBRATING OUR FOREVER"
+            label="AN EVENING TO REMEMBER"
             heading="Reception"
             headingColor="#5a3200"
-            description="Come celebrate our new beginning with an evening filled with love, laughter and cherished memories."
+            description="A Timeless gathering to mark the beginning of a new journey"
             date="21 February 2027"
             time="7:00 PM Onwards"
             venue="Mumbai"
             backgroundImage="/reception_gif.gif"
             backgroundPosition="center center"
+            eventTheme="Soft Regal Hues"
+            eventThemeColors="Ivory, Champagne, Beige, Rose"
             mapsUrl="https://www.google.com/maps/search/?api=1&query=The+Sea+Coast+Farm+%26+Cafe+Virar"
           />
 
